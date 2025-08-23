@@ -1,42 +1,128 @@
-<p align="center" style="background: rgba(0,0,0,0.6); border-radius: 10px; padding: 20px; padding-bottom: 0;">
-  <img 
-    src="https://github.com/NCJ-Hackademia/Assets/blob/main/Hackademia-Logo%20(1).png?raw=true" 
-    alt="Hackademia Logo" 
-    height="70"
-  >
-</p>
+# AstroGrid
 
-# Hackademia 2025 – Tensor Minds
+AstroGrid is a space mission control dashboard application for satellite management and monitoring.
 
-Welcome to the official repository for **Hackademia 2025 – Tensor Minds**, part of the national-level hackathon hosted by **National College Jayanagar**.  
+## Features
 
-We’re committed to the hackathon values of **innovation, integrity, and collaboration** — no early commits before the official start, regular and transparent progress updates, and adherence to all rules and guidelines.  
+- Satellite management and monitoring
+- Ground station overview
+- Mission planning and execution
+- Telemetry data visualization
+- Command execution
+- Anomaly detection and tracking
+- User authentication and role-based access control
 
----
+## Database Setup
 
-## **Team Information**
-- **Team Name:** Tensor Minds  
-- **Team Captain (GitHub):** [@mouryas-aiml](https://github.com/mouryas-aiml)  
-- **Repository Name:** 27-Tensor-Minds  
+AstroGrid uses MySQL as its database system.
 
----
+### Setting up MySQL
 
-## **Rules & Guidelines**
-1. **No early commits** before official start time.  
-2. **Commit regularly** to track progress.  
-3. Follow all instructions from **event heads & judges**.  
-4. **AI-generated code limit** → Code must be **less than 60% AI-generated**. Exceeding this limit will lead to disqualification.  
+1. Install MySQL on your system if you haven't already.
+2. Create a new database:
+   ```sql
+   CREATE DATABASE astrogrid;
+   ```
+3. Run the schema SQL script to set up the tables:
+   ```
+   mysql -u root -p astrogrid < astrogrid-schema.sql
+   ```
 
----
+### Environment Configuration
 
-## **Hackathon Timeline**
-- **23rd Aug 2025 – 8:00 PM** → First Checkpoint  
-- **24th Aug 2025 – 7:00 AM** → Second Checkpoint  
-- **24th Aug 2025 – 11:00 AM to 11:30 AM** → Final Submission  
-- **24th Aug 2025 – Post Submission** → Presentations  
+Create a `.env` file in the root directory with the following variables:
 
----
+```
+# Database configuration
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=astrogrid
 
-Good luck and happy hacking! 🎉
+# React app database settings
+REACT_APP_DB_HOST=localhost
+REACT_APP_DB_USER=root
+REACT_APP_DB_PASSWORD=your_password
+REACT_APP_DB_NAME=astrogrid
 
+# Application settings
+PORT=3001
+REACT_APP_API_URL=http://localhost:3001/api
+```
 
+## Installation
+
+1. Clone the repository
+2. Install dependencies:
+   ```
+   npm install
+   ```
+3. Start the development server:
+   ```
+   npm run dev
+   ```
+   This will start both the React frontend and the Express backend server.
+
+## Development
+
+### Backend Server
+
+The backend server is built with Express.js and handles the MySQL database operations.
+
+- `server.js` - Main Express server file
+- `astrogrid-schema.sql` - Database schema and sample data
+
+### Frontend Application
+
+The frontend is a React application using:
+
+- React Router for navigation
+- Tailwind CSS for styling
+- Recharts for data visualization
+
+## Available Scripts
+
+- `npm start` - Runs the React app in development mode
+- `npm run server` - Starts the Express server
+- `npm run dev` - Runs both the server and React app in parallel
+- `npm run build` - Builds the app for production
+- `npm test` - Runs tests
+
+## Browser Compatibility
+
+The application is designed to work in modern browsers and includes polyfills for older browsers.
+
+## Architecture
+
+AstroGrid uses a layered architecture:
+
+1. **UI Layer**: React components and pages
+2. **Service Layer**: Database adapter services that handle data operations
+3. **Database Layer**: MySQL database accessed through a RESTful API
+
+In development, the app uses a mock database that simulates MySQL operations. In production, it connects to a real MySQL database through the Express server.
+
+## Folder Structure
+
+- `/src` - React application source code
+  - `/components` - Reusable UI components
+  - `/pages` - Application pages
+  - `/services` - Data services
+  - `/utils` - Utility functions
+- `/public` - Static assets
+
+## Database Structure
+
+The database consists of these main tables:
+
+- `users` - User accounts and authentication
+- `satellites` - Satellite information
+- `ground_stations` - Ground station details
+- `missions` - Mission information
+- `telemetry` - Satellite telemetry data
+- `commands` - Commands sent to satellites
+- `anomalies` - Detected anomalies
+
+## License
+
+This project is licensed under the MIT License.
