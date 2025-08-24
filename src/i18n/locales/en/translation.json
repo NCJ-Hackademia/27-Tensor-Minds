@@ -1,0 +1,20 @@
+{
+  "app": {
+    "title": "AstroGrid",
+    "version": "v1.0.0"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "cmeDetection": "CME Detection",
+    "prediction": "Prediction & AI Analysis",
+    "groundStations": "Ground Stations",
+    "operatorDashboard": "Operator Dashboard",
+    "reports": "Aditya L1 Report",
+    "profileSettings": "Profile Settings",
+    "help": "Help & Documentation",
+    "logout": "Logout"
+  },
+  "common": {
+    "selectLanguage": "Select Language"
+  }
+}

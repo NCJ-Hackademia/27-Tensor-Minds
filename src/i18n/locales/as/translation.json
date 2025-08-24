@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "এষ্ট্ৰ’গ্ৰিড",
+    "dashboard": "ডেশ্ব’ৰ্ড",
+    "cmeDetection": "CME আৱিষ্কাৰ",
+    "prediction": "পূৰ্বানুমান আৰু AI বিশ্লেষণ",
+    "groundStations": "গ্ৰাউণ্ড ষ্টেচনসমূহ",
+    "operatorDashboard": "অপাৰেটৰ ডেশ্ব’ৰ্ড",
+    "reports": "আদিত্য L1 প্ৰতিবেদন",
+    "profileSettings": "প্ৰ’ফাইল ছেটিংছ",
+    "help": "সহায় আৰু ডকুমেন্টেচন",
+    "logout": "প্ৰস্থান কৰক"
+  }
+}

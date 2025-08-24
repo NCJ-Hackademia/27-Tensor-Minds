@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "ஆஸ்ட்ரோகிரிட்",
+    "dashboard": "டாஷ்போர்டு",
+    "cmeDetection": "CME கண்டறிதல்",
+    "prediction": "கணிப்பு மற்றும் AI பகுப்பாய்வு",
+    "groundStations": "தரை நிலையங்கள்",
+    "operatorDashboard": "ஆபரேட்டர் டாஷ்போர்டு",
+    "reports": "ஆதித்யா எல்1 அறிக்கை",
+    "profileSettings": "சுயவிவர அமைப்புகள்",
+    "help": "உதவி மற்றும் ஆவணங்கள்",
+    "logout": "வெளியேறு"
+  }
+}

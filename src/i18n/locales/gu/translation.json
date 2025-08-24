@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "એસ્ટ્રોગ્રિડ",
+    "dashboard": "ડેશબોર્ડ",
+    "cmeDetection": "સીએમઇ ડિટેક્શન",
+    "prediction": "અંદાજ અને એઆઇ વિશ્લેષણ",
+    "groundStations": "ગ્રાઉન્ડ સ્ટેશન્સ",
+    "operatorDashboard": "ઓપરેટર ડેશબોર્ડ",
+    "reports": "આદિત્ય એલ1 અહેવાલ",
+    "profileSettings": "પ્રોફાઇલ સેટિંગ્સ",
+    "help": "મદદ અને દસ્તાવેજીકરણ",
+    "logout": "લોગઆઉટ"
+  }
+}

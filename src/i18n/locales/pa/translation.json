@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "ਐਸਟ੍ਰੋਗ੍ਰਿਡ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "cmeDetection": "CME ਖੋਜ",
+    "prediction": "ਅਨੁਮਾਨ ਅਤੇ AI ਵਿਸ਼ਲੇਸ਼ਣ",
+    "groundStations": "ਗਰਾਊਂਡ ਸਟੇਸ਼ਨ",
+    "operatorDashboard": "ਓਪਰੇਟਰ ਡੈਸ਼ਬੋਰਡ",
+    "reports": "ਆਦਿਤਿਆ L1 ਰਿਪੋਰਟ",
+    "profileSettings": "ਪਰੋਫਾਈਲ ਸੈਟਿੰਗਜ਼",
+    "help": "ਮਦਦ ਅਤੇ ਦਸਤਾਵੇਜ਼ੀਕਰਨ",
+    "logout": "ਲਾਗ ਆਉਟ"
+  }
+}

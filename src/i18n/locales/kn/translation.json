@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "ಆಸ್ಟ್ರೋಗ್ರಿಡ್",
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "cmeDetection": "CME ಪತ್ತೆ",
+    "prediction": "ಅಂದಾಜು ಮತ್ತು AI ವಿಶ್ಲೇಷಣೆ",
+    "groundStations": "ಗ್ರೌಂಡ್ ಸ್ಟೇಷನ್‌ಗಳು",
+    "operatorDashboard": "ಆಪರೇಟರ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "reports": "ಆದಿತ್ಯ ಎಲ್1 ವರದಿ",
+    "profileSettings": "ಪ್ರೊಫೈಲ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "help": "ಸಹಾಯ ಮತ್ತು ದಸ್ತಾವೇಜು",
+    "logout": "ಲಾಗ್ ಔಟ್"
+  }
+}

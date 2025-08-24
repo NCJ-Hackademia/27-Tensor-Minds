@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white min-h-screen overflow-x-hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: linear-gradient(to bottom, #0a0e2e, #1a1a4a, #0a0e2e);
+    background-attachment: fixed;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgba(13, 71, 161, 0.1);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(33, 150, 243, 0.5);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(33, 150, 243, 0.8);
+  }
+
+  /* Layout */
+  .app-container {
+    @apply min-h-screen flex flex-col;
+  }
+
+  .content-wrapper {
+    @apply flex flex-1 relative z-10;
+    min-height: calc(100vh - 64px); /* Adjust based on header height */
+  }
+
+  .main-content {
+    @apply flex-1 flex flex-col overflow-hidden;
+  }
+
+  .content {
+    @apply flex-1 overflow-y-auto p-4 md:p-6;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-opacity-20 backdrop-blur-md rounded-xl border border-opacity-20 border-white border-opacity-10;
+    background: rgba(15, 23, 42, 0.7);
+    transition: all 0.3s ease;
+  }
+
+  .card:hover {
+    @apply transform -translate-y-1 shadow-lg;
+    box-shadow: 0 10px 25px -5px rgba(33, 150, 243, 0.2);
+  }
+
+  /* Button styles */
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+
+  .btn-primary:hover {
+    @apply transform -translate-y-0.5 shadow-md;
+    box-shadow: 0 10px 15px -3px rgba(33, 150, 243, 0.3), 0 4px 6px -2px rgba(33, 150, 243, 0.1);
+  }
+
+  /* Form elements */
+  input, select, textarea {
+    @apply bg-gray-800 bg-opacity-50 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200;
+  }
+
+  /* Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .content {
+      @apply p-3;
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "ଆଷ୍ଟ୍ରୋଗ୍ରିଡ୍",
+    "dashboard": "ଡ୍ୟାସବୋର୍ଡ",
+    "cmeDetection": "CME ସନ୍ଧାନ",
+    "prediction": "ଭବିଷ୍ୟବାଣୀ ଏବଂ AI ବିଶ୍ଳେଷଣ",
+    "groundStations": "ଗ୍ରାଉଣ୍ଡ ଷ୍ଟେସନଗୁଡିକ",
+    "operatorDashboard": "ଅପରେଟର ଡ୍ୟାସବୋର୍ଡ",
+    "reports": "ଆଦିତ୍ୟ L1 ରିପୋର୍ଟ",
+    "profileSettings": "ପ୍ରୋଫାଇଲ ସେଟିଂସମୂହ",
+    "help": "ସାହାଯ୍ୟ ଏବଂ ଡକ୍ୟୁମେଣ୍ଟେସନ",
+    "logout": "ଲଗଆଉଟ୍"
+  }
+}
